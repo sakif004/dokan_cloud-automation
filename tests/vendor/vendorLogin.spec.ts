@@ -3,9 +3,9 @@
 // test('test', async ({ page }) => {
 //     await page.goto('https://birdseye.staging.dokandev.com/vendor/login');
 //     await page.getByRole('textbox', { name: 'Email Address' }).click();
-//     await page.getByRole('textbox', { name: 'Email Address' }).fill('testvendorone@wedevs.com');
+//     await page.getByRole('textbox', { name: 'Email Address' }).fill('test-user-3@example.com');
 //     await page.getByRole('textbox', { name: 'Password' }).click();
-//     await page.getByRole('textbox', { name: 'Password' }).fill('testvendorone@wedevs.com');
+//     await page.getByRole('textbox', { name: 'Password' }).fill('test-user-3@example.com');
 //     await page.getByRole('button', { name: 'Sign In', exact: true }).click();
 //     await expect(page.getByRole('heading', { name: 'Dashboard' })).toBeVisible();
 // });
